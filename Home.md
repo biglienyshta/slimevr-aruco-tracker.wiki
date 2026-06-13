@@ -56,6 +56,7 @@ python main.py
 Follow these steps to configure the tracker for the first time:
 
 1. Camera Index: Find your camera by selecting the correct number in the Camera Index field (0 is usually the default webcam, 1 for the secondary, etc.).
+<img width="442" height="67" alt="image" src="https://github.com/user-attachments/assets/864f6b38-be1a-4bcf-9136-cea56809789f" />
 
 2. Marker Size: Enter the physical size of your printed ArUco marker in the Marker Size (mm) field.
 
