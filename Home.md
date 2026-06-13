@@ -65,6 +65,8 @@ How to measure: Measure the exact length of the outer black square border, not t
 <img width="638" height="635" alt="image" src="https://github.com/user-attachments/assets/0c127d5d-0d0a-4d36-b491-85bceff1529f" />
 
 3. Marker IDs: Enter the IDs of the markers you are using in the Marker IDs field, separated by commas (e.g., 1, 2, 3).
+<img width="443" height="65" alt="image" src="https://github.com/user-attachments/assets/b16e2d9e-40b2-42bd-9c9d-608ce518325d" />
+
 
 4. Camera Calibration: * Print the charuco_5x7_calibration.pdf file at exactly 100% scale.
 
@@ -73,12 +75,18 @@ Click the 📷 CALIBRATE button.
 Take at least 10 photos of the board in different parts of the frame by pressing the C key.
 
 Press ENTER to save the results.
+<img width="642" height="512" alt="image" src="https://github.com/user-attachments/assets/274366b7-1b9a-4b59-9f59-0a977a80c889" />
+
 
 5. Tuning Filters: * Click 👁 Preview.
 
 Move the marker around to find the extreme angles where tracking starts to degrade, and input these limits into Min Angle and Max Angle.
+<img width="642" height="512" alt="image" src="https://github.com/user-attachments/assets/458d1dbc-c59c-4ce2-8d21-95919f79efcc" />
+
 
 Step away from the camera to find the distance where the marker becomes unstable, and enter the perimeter size shown on the screen into Min Perim.
+<img width="434" height="133" alt="image" src="https://github.com/user-attachments/assets/b9f662dd-5344-4365-8818-a2a8dede0278" />
+
 
 6. Start Tracking: Click ▶ START to begin the headless tracking process.
 
