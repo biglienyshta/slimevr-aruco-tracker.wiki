@@ -75,6 +75,7 @@ Click the 📷 CALIBRATE button.
 Take at least 10 photos of the board in different parts of the frame by pressing the C key.
 
 Press ENTER to save the results.
+
 <img width="642" height="512" alt="image" src="https://github.com/user-attachments/assets/274366b7-1b9a-4b59-9f59-0a977a80c889" />
 
 
