@@ -62,7 +62,7 @@ Follow these steps to configure the tracker for the first time:
 <img width="443" height="65" alt="image" src="https://github.com/user-attachments/assets/81aa4c2c-a20a-411b-813e-e6eda86be948" />
 
 How to measure: Measure the exact length of the outer black square border, not the inner white pattern.
-<img width="1707" height="1707" alt="aruco size" src="https://github.com/user-attachments/assets/342ba759-52a2-4d59-a03e-9c8abb15782a" />
+<img width="638" height="635" alt="image" src="https://github.com/user-attachments/assets/0c127d5d-0d0a-4d36-b491-85bceff1529f" />
 
 3. Marker IDs: Enter the IDs of the markers you are using in the Marker IDs field, separated by commas (e.g., 1, 2, 3).
 
