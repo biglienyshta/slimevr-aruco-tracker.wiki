@@ -82,10 +82,12 @@ Press ENTER to save the results.
 5. Tuning Filters: * Click 👁 Preview.
 
 Move the marker around to find the extreme angles where tracking starts to degrade, and input these limits into Min Angle and Max Angle.
+
 <img width="642" height="512" alt="image" src="https://github.com/user-attachments/assets/458d1dbc-c59c-4ce2-8d21-95919f79efcc" />
 
 
 Step away from the camera to find the distance where the marker becomes unstable, and enter the perimeter size shown on the screen into Min Perim.
+
 <img width="434" height="133" alt="image" src="https://github.com/user-attachments/assets/b9f662dd-5344-4365-8818-a2a8dede0278" />
 
 
