@@ -59,8 +59,10 @@ Follow these steps to configure the tracker for the first time:
 <img width="442" height="67" alt="image" src="https://github.com/user-attachments/assets/864f6b38-be1a-4bcf-9136-cea56809789f" />
 
 2. Marker Size: Enter the physical size of your printed ArUco marker in the Marker Size (mm) field.
+<img width="443" height="65" alt="image" src="https://github.com/user-attachments/assets/81aa4c2c-a20a-411b-813e-e6eda86be948" />
 
 How to measure: Measure the exact length of the outer black square border, not the inner white pattern.
+<img width="1707" height="1707" alt="aruco size" src="https://github.com/user-attachments/assets/342ba759-52a2-4d59-a03e-9c8abb15782a" />
 
 3. Marker IDs: Enter the IDs of the markers you are using in the Marker IDs field, separated by commas (e.g., 1, 2, 3).
 
